@@ -1,5 +1,7 @@
 # ownclip-mcp
 
+[![ownclip-mcp MCP server](https://glama.ai/mcp/servers/thealanby/ownclip-mcp/badges/score.svg)](https://glama.ai/mcp/servers/thealanby/ownclip-mcp)
+
 Give your AI assistant a screen recorder, a screenshot tool, and a video editor.
 
 `ownclip-mcp` is an [MCP](https://modelcontextprotocol.io) server for
@@ -300,3 +302,8 @@ For help, write to support@ownclip.io.
 ## License
 
 MIT
+
+## On Glama
+
+[ownclip-mcp on Glama](https://glama.ai/mcp/servers/thealanby/ownclip-mcp) shows the server's listing and quality score. To run the
+tools you need a Mac with OwnClip installed: they act on the app on your own computer.
