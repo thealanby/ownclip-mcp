@@ -1,0 +1,24 @@
+{
+  "name": "ownclip-mcp",
+  "version": "0.3.2",
+  "mcpName": "io.github.thealanby/ownclip-mcp",
+  "description": "MCP server for OwnClip — screen recording, screenshots, transcription, and video editing on macOS.",
+  "keywords": ["mcp", "modelcontextprotocol", "ownclip", "screen-recording", "screenshot", "macos"],
+  "homepage": "https://ownclip.io/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/thealanby/ownclip-mcp.git" },
+  "bugs": { "email": "support@ownclip.io" },
+  "license": "MIT",
+  "type": "module",
+  "bin": { "ownclip-mcp": "dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "os": ["darwin"],
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

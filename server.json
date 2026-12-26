@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thealanby/ownclip-mcp",
+  "title": "OwnClip",
+  "description": "Record the screen, take screenshots, transcribe and edit video on a Mac, through OwnClip.",
+  "websiteUrl": "https://ownclip.io/mcp",
+  "repository": {
+    "url": "https://github.com/thealanby/ownclip-mcp",
+    "source": "github"
+  },
+  "version": "0.3.2",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ownclip-mcp",
+      "version": "0.3.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
